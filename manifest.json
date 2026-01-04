@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Стили для 1C IDE",
+  "version": "1.0",
+  "incognito": "split",
+  "description": "Переключает стили на https://app-917535609.1cmycloud.com/ide/*",
+  "icons": {
+      "32": "icon-32.png",
+      "64": "icon-64.png",
+      "128": "icon-128.png"
+  },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://app-917535609.1cmycloud.com/ide/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "32": "icon-32.png",
+      "64": "icon-64.png",
+      "128": "icon-128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://app-917535609.1cmycloud.com/ide/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

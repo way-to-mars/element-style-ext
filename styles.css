@@ -1,0 +1,4 @@
+/* Пример: увеличенный шрифт, тёмная тема */
+body { font-size: 1.2em; background: #222 !important; color: #fff !important; }
+code, pre { background: #444 !important; }
+button { border-radius: 8px; }
